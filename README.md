@@ -1,4 +1,4 @@
-# WEB
+# Portal de Atividades Complementares | Desenvolvimento WEB
 Portal web para os alunos acompanharem suas **horas complementares**: consultar atividades
 disponíveis, enviar certificados de atividades externas e ver o progresso em relação à carga
 horária exigida pelo curso. O coordenador avalia os certificados enviados pelos alunos do seu curso
